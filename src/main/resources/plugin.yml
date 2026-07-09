@@ -1,0 +1,16 @@
+name: PlaytimeStats
+version: 1.0
+main: nl.jdries.playtime.PlaytimePlugin
+api-version: '1.21'
+description: Playtime commands that read Minecraft's built-in stats files.
+authors: [jan]
+
+commands:
+  playtime:
+    description: Show your or another player's total playtime.
+    usage: /playtime [player]
+    aliases: [pt]
+  playtop:
+    description: Show the top playtime leaderboard.
+    usage: /playtop [count]
+    aliases: [ptop]
